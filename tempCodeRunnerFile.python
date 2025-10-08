@@ -1,0 +1,68 @@
+size = int(input("Enter size of table: "))
+
+table = [None for _ in range(size)]
+
+def display(table): 
+    print("key: Value")
+    for i, v in enumerate(table):
+        print(f"{i} : {v}")
+display(table)
+#inserting a value
+def insert(key):
+    index = hash_func(key)
+    for i in range(size):
+     new_index = (index + i) % size
+     if table[new_index] is None:
+              table[new_index] = key
+              print(f"Inserted {key} at index {new_index}")
+              return
+              print("Hash table is full! Cannot insert.")
+     elif table[index]==key:
+        print("value already exists collision occured at index", index)
+def search (table,key):
+    size=len(table)
+    start=hash_fun(key,size)
+    for i in range(size):
+        idx=(start+i)%size
+        if table[idx] is None:
+            return-1
+        if table[idx]==key:
+            return idx
+def delete(table,k):
+    pos=search(table,key)
+    if pos==-1:
+        print("element is not found in table")
+        return                                                                     
+    else:
+        print(f" element{key} is deleted at index,{pos}")
+        table[pos]=None
+    
+while True:
+    print("1.Insert key")
+    print("2.Dispaly key")
+    print("3.Search key")
+    print("5.Exit")
+    choice=int(input("enter your choice"))
+    if choice==1:
+       print("inserting a key")
+       k=int(input("enter key to be inserted"))
+       insert(key)
+                 
+    elif choice==2:
+       print("Displaying a key ")
+       display()
+    elif choice==3:
+       print("searching a key")
+       k=int(input("enter element to be searched"))
+       pos=search(table,k)
+       if pos==-1:
+        print("element is not in table")
+       else:
+           print(f"{k} is found at {pos}")
+    elif choice==4:
+       print("Delete a key")
+       k=int(input("enter key to be deleted "))
+       delete(table,k)
+    else :
+       print("exiting a program")
+    
