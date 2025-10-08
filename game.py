@@ -18,6 +18,7 @@ DEBUG_DRAW = False
 # Colors
 WHITE = (245, 245, 245)
 BLACK = (18, 18, 18)
+NIGGA = (0,0,0)
 DARK_GREY = (50, 50, 50)
 SKY = (135, 206, 235)
 GREEN = (60, 170, 60)
@@ -462,14 +463,14 @@ LEVELS = [
     [ # Level 1 (Secret/Bonus Level)
         "I.......................................................................................",
         "........................................................................................",
-        "...IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII...............",
+        "...IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII........",
         "........................................................................................",
         "........................................................................................",
         "I.......................................................................................",
         "I.....................................................................................",
         "I.......................................................................................",
         "I....S........C....C...CC.........................................................4....",
-        "XXXXXXXXXX....X....X...XX..XXXXXXX..XXXXXXXXX..XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+        "XXXXXXXXXX....X....X...XX..XX....X..XXX....XX..XX....XX....XXX....XXX....XX....XXXXXXX",
     ],
     [ # Level 2
         "........................................................................................",
@@ -596,7 +597,7 @@ class Shop:
             {"name": "Extra Life", "cost": 15, "type": "life"},
             {"name": "Red Skin", "cost": 0, "type": "skin", "color": RED},
             {"name": "White Skin", "cost": 0, "type": "skin", "color": WHITE},
-            {"name": "Black Skin", "cost": 1, "type": "skin", "color": DARK_GREY},
+            {"name": "Nigga Premium", "cost": 10, "type": "skin", "color": NIGGA},
             {"name": "Green Skin", "cost": 0, "type": "skin", "color": GREEN},
             {"name": "Purple Skin", "cost": 0, "type": "skin", "color": PURPLE},
             {"name": "Gold Skin", "cost": 5, "type": "skin", "color": GOLD},
